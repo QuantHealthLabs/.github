@@ -1,2 +1,2 @@
 # .github
-Used for shared Pull Request template. Must remain private.
+Used for shared Pull Request template. Must remain public.
