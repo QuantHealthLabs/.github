@@ -9,9 +9,6 @@ Tips:
 ## Summary
 <!-- What does this PR change? Why? Keep it short. -->
 
-## Asana
-- Task: <!-- Paste Asana task link here -->
-
 ## Type of change
 - [ ] feat (new feature)
 - [ ] fix (bug fix)
@@ -28,6 +25,7 @@ Tips:
 - [ ] If this change affects future distribution (SDK/BYOC), InfoSec has been notified in **#information-security**
 
 ## Checklist
+- [ ] This [PR has been attached to the corresponding Asana task](https://help.asana.com/s/article/github-and-asana-integration?language=en_US#gl-key).
 - [ ] I reviewed the diff myself (no debug code, commented-out blocks, or accidental changes)
 - [ ] I considered security implications (authn/authz, data exposure, secrets, dependency risk)
 - [ ] CI is green **or** exceptions are explained below
